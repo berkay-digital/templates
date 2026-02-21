@@ -13,7 +13,7 @@
     "seed": "npx convex import --table tasks sampleData.jsonl"
   },
   "dependencies": {
-    "@clerk/tanstack-react-start": "0.18.0",
+    "@clerk/tanstack-react-start": "0.29.5",
     "@convex-dev/react-query": "0.0.0-alpha.11",
     "@tanstack/react-query": "^5.81.2",
     "@tanstack/react-router-devtools": "^1.121.34",
@@ -36,6 +36,6 @@
     "tailwindcss": "^4.1.11",
     "typescript": "^5.8.3",
     "vite-tsconfig-paths": "^5.1.4",
-    "vite": "^6.3.5"
+    "vite": "^7.3.1"
   }
 }
